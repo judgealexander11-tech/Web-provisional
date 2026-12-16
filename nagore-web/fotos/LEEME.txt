@@ -1,2 +1,0 @@
-Mete aquí las imágenes de la galería (01.jpg, 02.jpg...) y apúntalas en js/datos/fotos.js.
-Conviene que pesen poco (menos de 500 KB cada una; con 1200 px de lado sobra).
