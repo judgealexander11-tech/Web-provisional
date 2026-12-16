@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Para Nagore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Share+Tech+Mono&family=Zen+Maru+Gothic:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/galeria.css">
+</head>
+<body data-page="galeria">
+<!-- el paisaje y el menú los dibuja js/comun.js -->
+<div class="scene" id="scene" aria-hidden="true"></div>
+<div class="app">
+  <header class="nav" id="nav"></header>
+
+  <main>
+    <section class="gal" aria-label="Galería">
+      <h2 class="gal-title">Galería</h2>
+      <p class="gal-sub">Pequeños fragmentos de buenos recuerdos.</p>
+
+      <div class="grid" id="grid"></div>
+
+      <div class="empty" id="empty">
+        <div class="ghost">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.6"/></svg>
+        </div>
+        <h3>Todavía no hay fotos</h3>
+        <p>Pronto habrá recuerdos aquí.</p>
+      </div>
+    </section>
+  </main>
+</div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+  <div class="lb-print">
+    <button type="button" class="lb-close" id="lbClose" aria-label="Cerrar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="lb-photo film"><img id="lbImg" alt=""><i class="grain" aria-hidden="true"></i><span class="stamp" id="lbStamp"></span></div>
+    <p class="lb-cap" id="lbCap"></p>
+  </div>
+</div>
+<script src="js/datos/fotos.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/galeria.js"></script>
+</body>
+</html>
