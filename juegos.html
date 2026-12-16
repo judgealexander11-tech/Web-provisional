@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Para Nagore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Share+Tech+Mono&family=Zen+Maru+Gothic:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/juegos.css">
+</head>
+<body data-page="juegos">
+<!-- el paisaje y el menú los dibuja js/comun.js -->
+<div class="scene" id="scene" aria-hidden="true"></div>
+<div class="app">
+  <header class="nav" id="nav"></header>
+
+  <main>
+    <section class="play" aria-label="Patio de juegos">
+      <h2 class="gal-title">Patio de juegos</h2>
+      <p class="gal-sub">Un rincón para jugar un rato.</p>
+
+      <div class="play-grid">
+        <article class="card" aria-labelledby="gardenTitle">
+          <h3 id="gardenTitle">Jardín</h3>
+          <p class="card-sub">Toca el jardín para plantar una flor.</p>
+          <svg class="garden-svg" id="garden" viewBox="0 0 360 260" role="img" aria-label="Jardín con flores hechas de formas geométricas">
+            <defs>
+              <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4ebf5"/><stop offset="1" stop-color="#fdf3df"/></linearGradient>
+            </defs>
+            <rect width="360" height="260" fill="url(#gSky)"/>
+            <circle cx="300" cy="46" r="20" fill="#ffeab0"/>
+            <g fill="#fff" opacity=".9"><circle cx="60" cy="52" r="14"/><circle cx="78" cy="46" r="18"/><circle cx="98" cy="54" r="12"/></g>
+            <ellipse cx="90" cy="262" rx="190" ry="78" fill="#cfe8c4"/>
+            <ellipse cx="290" cy="270" rx="200" ry="82" fill="#b9dcae"/>
+            <g id="gardenFlowers"></g>
+          </svg>
+          <div class="bar">
+            <span class="count" id="gardenCount">Flores: 0</span>
+            <button type="button" class="btn" id="plantBtn">Plantar una flor</button>
+            <button type="button" class="btn" id="clearBtn">Limpiar</button>
+          </div>
+        </article>
+
+        <article class="card" aria-labelledby="memoTitle">
+          <h3 id="memoTitle">Parejas de recuerdos</h3>
+          <p class="card-sub">Da la vuelta a las cartas y encuentra las parejas de fotos. Las recuerdas?</p>
+          <div class="memo-grid" id="memoGrid"></div>
+          <p class="memo-empty" id="memoEmpty"></p>
+          <div class="bar">
+            <span class="count" id="memoMoves">Intentos: 0</span>
+            <button type="button" class="btn" id="memoReset">Mezclar</button>
+          </div>
+          <p class="done-text" id="memoDone" role="status" aria-live="polite"></p>
+        </article>
+      </div>
+
+      <div class="panel">
+        <h3 class="sec">Para jugar y curiosear</h3>
+        <ul class="links" id="links"></ul>
+
+        <h3 class="sec">Últimas noticias</h3>
+        <p class="sec-note" id="newsNote"></p>
+        <div class="news" id="newsGrid"></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="js/datos/fotos.js"></script>
+<script src="js/datos/enlaces.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/juegos/jardin.js"></script>
+<script src="js/juegos/memoria.js"></script>
+<script src="js/juegos/noticias.js"></script>
+<script src="js/juegos/enlaces.js"></script>
+</body>
+</html>
